@@ -18,3 +18,4 @@ This one is a simple OLED display, a 0.96inch one.
 
 Here is a video showing how it functions:
 
+https://youtube.com/shorts/ufXj74Ca0VM
